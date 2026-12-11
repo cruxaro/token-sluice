@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "config": {
+    "page_tokens": 4,
+    "pages": 8,
+    "step_tokens": 8,
+    "prefill_chunk": 4,
+    "max_active": 3,
+    "queue_capacity": 4,
+    "aging_interval": 4,
+    "tick_limit": 100,
+    "event_limit": 3000
+  },
+  "requests": [
+    {"id":"draft", "arrival":0, "priority":0, "prompt":18, "decode":9},
+    {"id":"inline", "arrival":1, "priority":4, "prompt":4, "decode":4},
+    {"id":"report", "arrival":2, "priority":7, "prompt":12, "decode":8},
+    {"id":"abandoned", "arrival":3, "priority":3, "prompt":10, "decode":4, "cancel":8},
+    {"id":"over-size", "arrival":4, "priority":0, "prompt":32, "decode":1},
+    {"id":"summary", "arrival":6, "priority":5, "prompt":4, "decode":5}
+  ]
+}
