@@ -5,8 +5,12 @@ scheduler and bounded key-value cache page pool. Compare FIFO and priority
 aging, follow a single request through suspension and prefix recomputation, and
 inspect how cancellation and queue capacity affect latency.
 
-The source is available for pre-release verification. Build on macOS or Linux
-with Go 1.25 or later.
+Build on macOS or Linux with Go 1.25 or later.
+
+Download the [v0.1.0 source archive and SHA-256 manifest](https://github.com/cruxaro/token-sluice/releases/tag/v0.1.0)
+with access to the private repository. Verify the archive with
+`shasum -a 256 -c SHA256SUMS` before extracting it. Run the commands below
+from the extracted directory or a source checkout.
 
 ```sh
 GOPROXY=off go install ./cmd/token-sluice
