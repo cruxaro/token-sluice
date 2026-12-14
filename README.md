@@ -7,8 +7,7 @@ inspect how cancellation and queue capacity affect latency.
 
 Build on macOS or Linux with Go 1.25 or later.
 
-Download the [v0.1.0 source archive and SHA-256 manifest](https://github.com/cruxaro/token-sluice/releases/tag/v0.1.0)
-with access to the private repository. Verify the archive with
+Download the [v0.1.0 source archive and SHA-256 manifest](https://github.com/cruxaro/token-sluice/releases/tag/v0.1.0). Verify the archive with
 `shasum -a 256 -c SHA256SUMS` before extracting it. Run the commands below
 from the extracted directory or a source checkout.
 
